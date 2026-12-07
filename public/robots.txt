@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://prompt-library-7zfw1hrx3-library-496a.vercel.app/sitemap.xml
+Sitemap: https://prompt-library-m90bu4zpa-library-496a.vercel.app/sitemap.xml
