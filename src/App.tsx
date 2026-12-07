@@ -432,8 +432,7 @@ const matchesCategory =
     const matchesFavorites =
       !onlyFavorites || favorites.includes(p.id)
 
-    return matchesSearch && (!categoryFilter ||
-      p.category_id === categoryFilter) && matchesFavorites
+    return matchesSearch && matchesCategory && matchesFavorites
   })
 
   if (loading && !user) {
