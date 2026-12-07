@@ -1,0 +1,237 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #f7f6fc;
+  color: #242139;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 12px;
+  padding: 11px 17px;
+  background: #eeeafd;
+  color: #6545cb;
+  font-weight: 600;
+  transition: .2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  background: #e1d9ff;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.navbar {
+  height: 76px;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 7%;
+  border-bottom: 1px solid #eeeaf5;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand {
+  font-size: 21px;
+  font-weight: 800;
+  color: #7047d7;
+  letter-spacing: -1px;
+}
+
+.nav-right {
+  display: flex;
+  gap: 8px;
+}
+
+.main {
+  max-width: 1150px;
+  margin: auto;
+  padding: 35px 25px;
+}
+
+.hero {
+  text-align: center;
+  padding: 65px 15px 55px;
+  background: linear-gradient(135deg, #eee9ff, #f9f5ff, #e8eaff);
+  border-radius: 28px;
+}
+
+.hero-icon {
+  font-size: 48px;
+  color: #8055df;
+}
+
+.hero h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  margin: 12px 0;
+  font-weight: 800;
+  color: #38245f;
+}
+
+.hero p {
+  color: #77718d;
+  font-size: 16px;
+  margin-bottom: 28px;
+}
+
+.search {
+  width: min(500px, 90%);
+  padding: 16px 20px;
+  border: 1px solid #e4def2;
+  border-radius: 15px;
+  background: white;
+  outline: none;
+  box-shadow: 0 5px 20px #7760a015;
+}
+
+.search:focus, .form input:focus, .form textarea:focus {
+  border-color: #8965e5;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 38px 0 25px;
+}
+
+.toolbar h2 {
+  margin-right: auto;
+  font-size: 22px;
+}
+
+.add {
+  background: #7149d7;
+  color: white;
+}
+
+.add:hover {
+  background: #5932bd;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.prompt-card, .form {
+  background: white;
+  border: 1px solid #eeeaf5;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 5px 20px #40306008;
+}
+
+.category {
+  color: #7853d2;
+  background: #f0ebff;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.heart {
+  float: right;
+  font-size: 20px;
+  padding: 3px 8px;
+}
+
+.prompt-card h3 {
+  margin-top: 22px;
+}
+
+.prompt-card p {
+  color: #777;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.empty {
+  color: #858096;
+  text-align: center;
+  grid-column: 1 / -1;
+  padding: 50px 10px;
+}
+
+.form {
+  display: grid;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.form input, .form textarea, .form select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e7e1f1;
+  border-radius: 12px;
+  outline: none;
+  background: white;
+}
+
+.form textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+footer {
+  text-align: center;
+  color: #9991aa;
+  padding: 55px 10px 25px;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 0 16px;
+    height: 65px;
+  }
+
+  .brand {
+    font-size: 16px;
+  }
+
+  .main {
+    padding: 20px 14px;
+  }
+
+  .hero {
+    padding: 45px 12px;
+  }
+
+  .toolbar {
+    gap: 8px;
+  }
+
+  .toolbar h2 {
+    width: 100%;
+  }
+
+  .toolbar button {
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
